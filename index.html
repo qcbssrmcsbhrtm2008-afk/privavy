@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="私密录音本隐私政策。了解麦克风权限、离线模型下载，以及录音和转写文字如何保存在本机。">
+  <meta name="color-scheme" content="light dark">
+  <title>私密录音本隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5ef;
+      --paper: #fffefa;
+      --text: #172a23;
+      --muted: #465b52;
+      --line: #d9dfd6;
+      --accent: #1b6b4c;
+      --hero: #12352a;
+      --hero-muted: #dcece3;
+      --hero-accent: #b9ecc5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101915;
+        --paper: #18241e;
+        --text: #e7f0e8;
+        --muted: #bfd1c3;
+        --line: #35453b;
+        --accent: #a0e2ba;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 1rem/1.8 system-ui, "Microsoft YaHei", "PingFang SC", sans-serif;
+    }
+    main { max-width: 58rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+    header {
+      padding: clamp(1.5rem, 6vw, 3.75rem);
+      border-radius: 1.5rem;
+      background: var(--hero);
+      color: #fff;
+    }
+    header time { color: var(--hero-muted); font-size: .9rem; }
+    h1 { margin: .55rem 0 1rem; font-size: clamp(1.8rem, 4.8vw, 3.4rem); line-height: 1.2; }
+    header p { margin: 0; max-width: 36em; color: var(--hero-muted); }
+    header strong { color: var(--hero-accent); }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem 1.35rem;
+      padding: 1.1rem .5rem;
+    }
+    nav a { color: var(--accent); font-weight: 650; text-underline-offset: .24em; }
+    nav a:focus-visible { outline: .15rem solid currentColor; outline-offset: .25rem; }
+    article {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 1.25rem;
+      padding-inline: clamp(1.15rem, 5vw, 3rem);
+    }
+    section { padding-block: clamp(1.3rem, 4vw, 2.25rem); scroll-margin-top: 1rem; }
+    section + section { border-top: 1px solid var(--line); }
+    h2 { margin: 0 0 .4rem; font-size: clamp(1.2rem, 3vw, 1.45rem); line-height: 1.4; }
+    section p { margin: 0; color: var(--muted); }
+    section p + p { margin-top: .65rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <time datetime="2026-12-05">更新于 2026 年 12 月 5 日</time>
+      <h1>私密录音本隐私政策</h1>
+      <p>录音和语音转写 <strong>100% 在设备本地运行</strong>。本应用没有自建服务器，无需注册账号，您的录音与转写文字始终留在设备上。</p>
+    </header>
+    <nav aria-label="政策目录">
+      <a href="#microphone">麦克风权限</a>
+      <a href="#network">网络权限</a>
+      <a href="#storage">本地存储</a>
+      <a href="#sharing">数据共享</a>
+      <a href="#deletion">删除数据</a>
+    </nav>
+    <article aria-label="隐私政策正文">
+      <section id="microphone">
+        <h2>麦克风权限</h2>
+        <p>只有您点击「开始录音」时，应用才会请求系统麦克风权限。麦克风仅用于您主动开始的本地录音。您可以在系统设置中撤销授权，已有记录仍可管理。</p>
+      </section>
+      <section id="network">
+        <h2>网络权限</h2>
+        <p>应用仅在设备还没有离线语音模型时联网下载模型。下载完成后，转写可在断网状态下使用。</p>
+        <p>模型托管站点及备用镜像可能接收到 IP 地址等常规连接信息。下载请求不包含录音、转写文字或密码。</p>
+      </section>
+      <section id="storage">
+        <h2>本地存储</h2>
+        <p>转写文字、记录时间和文件位置存入设备本地的 SQLCipher 加密数据库，录音文件单独保存在应用私有目录。数据库密钥保存在系统安全存储中。</p>
+        <p>隐私同意、语言偏好和试用解锁状态也保存在本机。应用锁的指纹或面容验证由设备系统完成，应用仅接收验证结果。</p>
+      </section>
+      <section id="sharing">
+        <h2>数据共享</h2>
+        <p>本应用不向任何第三方出售、共享或上传您的录音、转写文字或记录数据，也不使用广告 SDK 或云同步服务。</p>
+      </section>
+      <section id="deletion">
+        <h2>保存期限与删除</h2>
+        <p>您可在应用内删除单条记录，或在设置中清空当前记录库的录音与文本。清除系统中的应用数据也会删除本机的记录、模型及设置。</p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
